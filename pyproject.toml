@@ -1,0 +1,19 @@
+[project]
+name = "ideogram-edit-canvas"
+description = "Unofficial Nano-Banana-style box editor for ComfyUI that writes ready-to-use Ideogram image-to-image edit captions. Draw, move, resize, recolour, cut out or remove subjects (or click SAM masks) and each action picks its Ideogram tag and exact bbox automatically. No LLM needed."
+version = "0.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/Moses2917/ComfyUI-Ideogram-Edit-Canvas"
+Documentation = "https://github.com/Moses2917/ComfyUI-Ideogram-Edit-Canvas#readme"
+"Bug Tracker" = "https://github.com/Moses2917/ComfyUI-Ideogram-Edit-Canvas/issues"
+
+[tool.comfy]
+PublisherId = "chillarmo"
+DisplayName = "Ideogram Edit Canvas"

@@ -1,0 +1,5 @@
+# Files kept in the GitHub repo but left out of the Comfy Registry package (.gitignore syntax)
+.github/
+tests/
+docs/
+*.psd
